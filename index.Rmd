@@ -12,4 +12,6 @@ output:
   postcards::jolla
 ---
  
-Cursando o terceiro período de Engenahria Mecatrônica na UFSJ
+Cursando o terceiro período de Engenharia Mecatrônica na UFSJ
+
+usethis::use_git()
