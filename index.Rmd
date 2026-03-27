@@ -14,7 +14,3 @@ output:
  
 Cursando o terceiro período de Engenharia Mecatrônica na UFSJ
 
-usethis::use_git()
-usethis::use_github()
-git commit -m "alguma coisa"
-git push
