@@ -1,0 +1,15 @@
+---
+title: "Ian Pereira Venturato"
+image: "IMG_0109.JPG"
+links:
+  - label: GitHub
+    url: "https://github.com/ianventurato"
+  - label: Email
+    url: "ianpventurato@gmail.com"
+  - label: Relatórios
+    url: "./relatorio/index.html"
+output:
+  postcards::jolla
+---
+ 
+Cursando o terceiro período de Engenahria Mecatrônica na UFSJ
