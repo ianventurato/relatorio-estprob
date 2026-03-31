@@ -1,6 +1,6 @@
 ---
 # Só mude aqui!!!!
-author: "Nome do Aluno"
+author: "Ian Pereira Venturato & Rafael Roberto Rocha de Oliveira"
 title: "Relatório de Aula Prática 01"
 bibliography: referencias.bib
 # A partir daqui nao faca alteracoes!!!!!
@@ -28,9 +28,10 @@ execute:
 
 ## 📌 Introdução
 
-Descreva o contexto da prática e sua importância.
+Compreender a variabilidade em experimentos físicos é essencial para avaliar a confiabilidade dos resultados. Em sistemas reais, como o de uma catapulta, pequenas mudanças nas condições de lançamento podem gerar diferenças expressivas na distância percorrida pelo projétil.
 
-> Exemplo: análise da variabilidade em experimentos físicos utilizando uma catapulta.
+Neste trabalho, utilizamos uma catapulta para investigar como fatores controláveis e não controláveis afetam o desempenho dos lançamentos, analisando tanto a variabilidade dos dados quanto a relação entre sucessivos disparos.
+
 
 
 
@@ -38,89 +39,155 @@ Descreva o contexto da prática e sua importância.
 
 ### Objetivo geral
 
-Descrever o objetivo principal da prática.
+O objetivo principal é analisar a variabilidade dos resultados obtidos com a catapulta e investigar se existe relação entre o número de lançamentos e a distância alcançada.
 
 ### Objetivos específicos
 
-- Coletar dados experimentais  
-- Aplicar estatística descritiva  
-- Construir gráficos  
-- Interpretar resultados  
+
+-Avaliar a variabilidade das distâncias obtidas nos lançamentos da catapulta
+
+-Verificar a consistência dos resultados ao longo dos ensaios
+
+-Identificar a presença de tendências ao longo dos lançamentos (como aumento ou diminuição das distâncias)
+
+-Analisar a possível relação entre o número de lançamentos e a distância percorrida
+
+-Investigar a influência de fatores não controlados, como fadiga do material e erros experimentais
+
+-Detectar possíveis valores atípicos (outliers) nos dados coletados
 
 ---
 
 ## 📚  Fundamentação Teórica
 
-Apresente os conceitos principais:
+A catapulta funciona convertendo energia potencial elástica em energia cinética. Ao ser acionada, essa energia é transferida ao projétil, definindo sua trajetória.
 
-- Média
-- Variância
-- Desvio padrão
-- Amostragem
+Em experimentos físicos, a variabilidade pode surgir por diferentes motivos:
 
-$$
-\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i
-$$
+- imperfeições do equipamento
+- desgaste ou fadiga dos materiais
+- erros humanos na execução
+- condições ambientais externas
+
+Do ponto de vista estatístico, essa variabilidade é estudada por meio de medidas de dispersão e correlação entre variáveis. A análise da relação entre número de lançamentos e distância, por exemplo, pode revelar padrões de desempenho ao longo do tempo.
+
 
 ---
 
 ## ⚙️ Metodologia
 
-::: {.callout-note}
-Descreva como o experimento foi realizado.
-:::
+O experimento foi conduzido considerando os seguintes fatores:
 
-- Materiais utilizados  
-- Procedimento  
-- Número de repetições  
+- Fator O: nível 2
+- Fator A: nível 3 (+) e nível 4 (−)
+- Fator B: ângulo fixo de 90°
+
+Foram realizados múltiplos lançamentos, registrando-se a distância de cada disparo. A análise incluiu:
+
+- organização dos dados coletados
+- avaliação da variabilidade
+- estudo da relação entre lançamentos e distância
+
 
 ---
 
 ## 🔍 Resultados e Discussão
 
-Apresente e interprete os resultados obtidos a partir dos dados coletados.
+5.1 Dados coletados
 
-- Descreva os principais resultados numéricos (média, variabilidade, etc.).
-- Comente o comportamento dos dados observados nos gráficos.
-- Indique se há presença de valores discrepantes (outliers).
-- Avalie se os dados apresentam simetria ou tendência.
+Os resultados variaram entre 276,4 cm e 326,0 cm, com destaque para o primeiro lançamento, que apresentou a maior distância.
 
-Em seguida, discuta os resultados à luz dos conceitos teóricos:
 
-- Os resultados estão de acordo com o esperado?
-- Há grande variabilidade? O que isso significa no contexto do experimento?
-- Quais fatores podem ter influenciado os resultados?
-- Existem possíveis fontes de erro experimental?
+5.2 Variabilidade
 
-Procure não apenas descrever, mas **interpretar os dados**.
+- O primeiro disparo foi significativamente mais alto, sugerindo ajuste inicial ou comportamento atípico.
+- Após os primeiros ensaios, os valores se estabilizaram.
+- Observou-se uma leve tendência de redução das distâncias ao longo do experimento.
 
-### 💬 Exemplo de como citar uma referência bibliográfica
+Esses pontos mostram que o sistema não mantém desempenho constante, sendo afetado por fatores externos e não controlados.
 
-Depois de inserido as informaçõe no arquivo **referencias.bib**, use:
 
-- Segundo @Rbasico2022
-- Tudo é um objeto em R [@Rbasico2022]
+5.3 Correlação entre lançamentos e distância
+
+A análise indica uma tendência negativa: quanto maior o número de lançamentos, menor a distância percorrida. Isso pode estar relacionado a:
+
+- fadiga do material da catapulta
+- perda gradual de eficiência do sistema
+- pequenas inconsistências na execução dos disparos
+
+
+5.4 Discussão geral
+
+Mesmo com fatores controlados, os resultados revelam:
+
+- variabilidade relevante entre os lançamentos
+- perda de desempenho ao longo do tempo
+- influência significativa de fatores externos
+
+O valor elevado no primeiro lançamento pode indicar maior eficiência inicial ou necessidade de calibração do equipamento.
+
 
 ### 📊  Análise de Dados
 
-```{r}
-distancia <- c(10.2, 9.8, 10.5, 10.1, 9.9, 10.3)
-distancia
-```
+library(leem)
+
+dados <- c(326, 294.8, 296.7, 299, 295.8, 298.5, 300.6, 285.1, 287.1, 292.3, 290.8, 287.9, 282.9, 285.3, 281.5, 278.4, 276.4, 281.7, 277.1, 285.3, 277.3, 281.8)
+
+sort(dados)
+
+meus_dados <- new_leem(dados, variable = "continuous")
+
+tab_dados <- new_leem(dados, variable = "continuous")
+
+tabfreq(tab_dados, k = 3)
+
+media_tab   <- mean(meus_dados)
+print(paste("A Média pela tabela é:", round(media_tab, 2)))
+
+media_exata   <- mean(dados)
+print(paste("A Média exata é:", round(media_exata, 2)))
+
+mediana_tab <- median(meus_dados)
+print(paste("A Mediana pela tabela é:", round(mediana_tab, 2)))
+
+mediana_exata <- median(dados)
+print(paste("A Mediana exata é:", round(mediana_exata, 2)))
+
+moda_tab <- mfreq(meus_dados)
+print(paste("A Moda pela tabela é:", moda_tab))
+
+moda_exata  <- names(moda_tab[moda_tab == max(moda_tab)])
+print(paste("A Moda exata é:", moda_exata))
+
+variancia_tab <- variance(meus_dados)
+print(paste("A Variância pela tabela é:", round(variancia_tab, 2)))
+
+variancia_dados <- var(dados)
+print(paste("A Variância exata é:", round(variancia_dados, 2)))
+
+desvio_padrao_tab <- leem::mstde(meus_dados)
+print(paste("O Desvio Padrão pela tabela é:", round(desvio_padrao_tab, 2)))
+
+desvio_padrao_dados <- sd(dados)
+print(paste("O Desvio Padrão exato é:", round(desvio_padrao_dados, 2)))
 
 ## 🧠 Considerações finais
 
-Apresente uma síntese dos principais pontos observados no experimento.
+O experimento evidenciou variabilidade significativa nas distâncias, reforçando a importância de considerar fatores não controlados. Também foi observada uma tendência de redução no desempenho, possivelmente associada à fadiga do sistema.
 
-- Retome o objetivo da prática e indique se ele foi alcançado.
-- Destaque os principais aprendizados obtidos.
-- Comente brevemente sobre a qualidade dos dados coletados.
-- Sugira possíveis melhorias no procedimento experimental.
+Para aumentar a confiabilidade dos resultados, recomenda-se:
 
-Evite repetir apenas os resultados; foque nas **conclusões e reflexões** sobre a prática realizada.
+- realizar replicações
+- padronizar melhor os lançamentos
+- revisar periodicamente o equipamento
+- variar outros fatores, como o ângulo de lançamento
 
-## Aprenda Quarto
+Essas medidas podem reduzir a variabilidade e tornar os resultados mais consistentes.
 
-Acesse [Quarto](https://quarto.org/).
+
 
 ## 📖 Referências
+
+- BENDEIVIDE. Experimento da catapulta. Acesso em: 28 mar. 2026.
+- BENDEIVIDE. Relatório 01 – Estatística e Probabilidad. Acesso em: 28 mar. 2026.
+- HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de Física: Mecânica. 10. ed. Rio de Janeiro: LTC, 2016.
