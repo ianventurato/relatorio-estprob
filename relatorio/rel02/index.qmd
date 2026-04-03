@@ -1,6 +1,6 @@
 ---
 # Só mude aqui!!!!
-author: "Nome do Aluno"
+author: "Ian Pereira Venturato & Rafael Roberto Rocha de Oliveira"
 title: "Relatório de Aula Prática 02"
 bibliography: referencias.bib
 # A partir daqui nao faca alteracoes!!!!!
@@ -28,99 +28,121 @@ execute:
 
 ## 📌 Introdução
 
-Descreva o contexto da prática e sua importância.
+A linguagem R é amplamente utilizada para análise estatística, manipulação de dados e visualização gráfica. Trata-se de um ambiente de programação livre e de código aberto, que vem sendo cada vez mais adotado em áreas como ciência de dados, engenharia e pesquisa acadêmica.
 
-> Exemplo: análise da variabilidade em experimentos físicos utilizando uma catapulta.
-
-
+Seu uso permite desde operações simples até análises mais complexas, além da criação de gráficos, relatórios e aplicações interativas. Neste contexto, compreender seus fundamentos é essencial para o desenvolvimento de habilidades analíticas.
 
 ## 🎯 Objetivos
 
 ### Objetivo geral
 
-Descrever o objetivo principal da prática.
+Apresentar os conceitos básicos da linguagem R e seu funcionamento.
 
 ### Objetivos específicos
 
-- Coletar dados experimentais  
-- Aplicar estatística descritiva  
-- Construir gráficos  
-- Interpretar resultados  
+0-Entender o que é a linguagem R
+-Compreender como o ambiente R funciona
+-Identificar os principais tipos de dados
+-Conhecer as estruturas básicas da linguagem0
+-Aplicar comandos simples para análise de dados
 
 ---
 
 ## 📚  Fundamentação Teórica
 
-Apresente os conceitos principais:
+A linguagem R foi desenvolvida com base na linguagem S e tem como principal finalidade a análise de dados e a estatística computacional. Além de ser uma linguagem de programação, ela funciona como um ambiente completo que integra ferramentas para manipulação, cálculo e visualização de dados.
 
-- Média
-- Variância
-- Desvio padrão
-- Amostragem
+Uma das principais características do R é ser um software livre, permitindo que usuários utilizem, modifiquem e compartilhem o código. Outro ponto importante é sua extensibilidade, já que novas funcionalidades podem ser adicionadas por meio de pacotes.
 
-$$
-\bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i
-$$
+O R também utiliza o conceito de escopo léxico, o que permite que funções acessem variáveis definidas em seu ambiente de criação, proporcionando maior flexibilidade na programação.
 
 ---
 
-## ⚙️ Metodologia
+## ⚙️ Desenvolvimento
 
-::: {.callout-note}
-Descreva como o experimento foi realizado.
-:::
+### Ambiente R e RStudio
 
-- Materiais utilizados  
-- Procedimento  
-- Número de repetições  
+O R pode ser utilizado diretamente por meio do console, porém é comum o uso do RStudio, que oferece uma interface gráfica mais organizada e intuitiva.
 
----
+O ambiente de trabalho é composto principalmente por:
 
-## 🔍 Resultados e Discussão
+-Console (execução de comandos)
+-Editor de scripts (criação de códigos)
+-Workspace (armazenamento de objetos)
 
-Apresente e interprete os resultados obtidos a partir dos dados coletados.
+### Comandos básicos
 
-- Descreva os principais resultados numéricos (média, variabilidade, etc.).
-- Comente o comportamento dos dados observados nos gráficos.
-- Indique se há presença de valores discrepantes (outliers).
-- Avalie se os dados apresentam simetria ou tendência.
+Os comandos são executados diretamente no console ou por meio de scripts. O operador <- é utilizado para atribuição de valores a objetos.
 
-Em seguida, discuta os resultados à luz dos conceitos teóricos:
+2 + 2
+x <- 10
+y <- 5
+x + y
 
-- Os resultados estão de acordo com o esperado?
-- Há grande variabilidade? O que isso significa no contexto do experimento?
-- Quais fatores podem ter influenciado os resultados?
-- Existem possíveis fontes de erro experimental?
+### Objetos e tipos de dados
 
-Procure não apenas descrever, mas **interpretar os dados**.
+No R, tudo é tratado como objeto. Os principais tipos de dados são:
 
-### 💬 Exemplo de como citar uma referência bibliográfica
+-Numérico
+-Caractere
+-Lógico
 
-Depois de inserido as informaçõe no arquivo **referencias.bib**, use:
+a <- 10
+b <- "texto"
+c <- TRUE
 
-- Segundo @Rbasico2022
-- Tudo é um objeto em R [@Rbasico2022]
+### Estruturas de dados
 
-### 📊  Análise de Dados
+As estruturas de dados são fundamentais para organizar informações. As principais são:
 
-```{r}
-distancia <- c(10.2, 9.8, 10.5, 10.1, 9.9, 10.3)
-distancia
-```
+-Vetores: armazenam elementos do mesmo tipo
+-Matrizes: dados organizados em linhas e colunas
+-Listas: permitem diferentes tipos de dados
+-Data frames: estruturas tabulares semelhantes a planilhas
 
-## 🧠 Considerações finais
+v <- c(1, 2, 3, 4)
 
-Apresente uma síntese dos principais pontos observados no experimento.
+### Funções
 
-- Retome o objetivo da prática e indique se ele foi alcançado.
-- Destaque os principais aprendizados obtidos.
-- Comente brevemente sobre a qualidade dos dados coletados.
-- Sugira possíveis melhorias no procedimento experimental.
+Funções são blocos de código reutilizáveis que executam tarefas específicas. O R possui diversas funções prontas e também permite a criação de funções personalizadas.
 
-Evite repetir apenas os resultados; foque nas **conclusões e reflexões** sobre a prática realizada.
+soma <- function(a, b) {
+  return(a + b)
+}
 
-## Aprenda Quarto
+### Importação e exportação de dados
 
-Acesse [Quarto](https://quarto.org/).
+O R permite trabalhar com dados externos, sendo possível importar e exportar arquivos.
+
+dados <- read.csv("arquivo.csv")
+write.csv(dados, "saida.csv")
+
+### Pacotes
+
+Os pacotes são conjuntos de funções adicionais que expandem as funcionalidades da linguagem.
+
+install.packages("ggplot2")
+library(ggplot2)
+
+Eles são essenciais para análises mais avançadas e visualizações de dados.
+
+### Boas práticas
+
+Para garantir qualidade no código, é importante:
+
+-Utilizar nomes claros para variáveis
+-Comentar o código
+-Manter organização nos scripts
+-Evitar repetições desnecessárias
+
+## 🧠 Conclusão
+
+A linguagem R se destaca como uma ferramenta poderosa para análise de dados, oferecendo uma ampla variedade de recursos para manipulação, cálculo e visualização.
+
+O entendimento dos conceitos básicos é fundamental para avançar no uso da linguagem, permitindo o desenvolvimento de análises mais complexas e aplicações práticas em diversas áreas.
 
 ## 📖 Referências
+
+-BATISTA, B. D. O.; OLIVEIRA, D. A. B. J. Coleção Estudando o Ambiente R (Volume I). Ouro Branco, MG: 2022.
+-Playlist de aulas sobre linguagem R (YouTube):
+https://www.youtube.com/watch?v=pJmhR9MumAs&list=PL-20Z1XFWKR1DVL3ue5yhGBWcH-XUH67r
