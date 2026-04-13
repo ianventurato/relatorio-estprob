@@ -1,5 +1,5 @@
 ---
-title: "Ian Pereira Venturato"
+title: "Ian Pereira Venturato & Rafael Roberto Rocha de Oliveira"
 image: "IMG_0109.JPG"
 links:
   - label: GitHub
@@ -12,5 +12,5 @@ output:
   postcards::jolla
 ---
  
-Cursando o terceiro período de Engenharia Mecatrônica na UFSJ
+Aluno de Engenharia Mecatrônica na UFSJ
 

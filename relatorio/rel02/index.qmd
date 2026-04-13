@@ -144,5 +144,6 @@ O entendimento dos conceitos básicos é fundamental para avançar no uso da lin
 ## 📖 Referências
 
 -BATISTA, B. D. O.; OLIVEIRA, D. A. B. J. Coleção Estudando o Ambiente R (Volume I). Ouro Branco, MG: 2022.
+
 -Playlist de aulas sobre linguagem R (YouTube):
 https://www.youtube.com/watch?v=pJmhR9MumAs&list=PL-20Z1XFWKR1DVL3ue5yhGBWcH-XUH67r

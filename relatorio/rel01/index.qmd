@@ -1,4 +1,4 @@
----
+  ---
 # Só mude aqui!!!!
 author: "Ian Pereira Venturato & Rafael Roberto Rocha de Oliveira"
 title: "Relatório de Aula Prática 01"
@@ -43,18 +43,14 @@ O objetivo principal é analisar a variabilidade dos resultados obtidos com a ca
 
 ### Objetivos específicos
 
+ 
+- Avaliar a variabilidade das distâncias obtidas nos lançamentos da catapulta
 
--Avaliar a variabilidade das distâncias obtidas nos lançamentos da catapulta
+- Analisar a possível relação entre o número de lançamentos e a distância percorrida
 
--Verificar a consistência dos resultados ao longo dos ensaios
+- Investigar a influência de fatores não controlados, como fadiga do material e erros experimentais
 
--Identificar a presença de tendências ao longo dos lançamentos (como aumento ou diminuição das distâncias)
-
--Analisar a possível relação entre o número de lançamentos e a distância percorrida
-
--Investigar a influência de fatores não controlados, como fadiga do material e erros experimentais
-
--Detectar possíveis valores atípicos (outliers) nos dados coletados
+- Detectar possíveis valores atípicos nos dados coletados
 
 ---
 
@@ -129,11 +125,15 @@ O valor elevado no primeiro lançamento pode indicar maior eficiência inicial o
 
 ### 📊  Análise de Dados
 
+```{r,eval = TRUE}
+
 library(leem)
 
 dados <- c(326, 294.8, 296.7, 299, 295.8, 298.5, 300.6, 285.1, 287.1, 292.3, 290.8, 287.9, 282.9, 285.3, 281.5, 278.4, 276.4, 281.7, 277.1, 285.3, 277.3, 281.8)
 
 sort(dados)
+
+
 
 meus_dados <- new_leem(dados, variable = "continuous")
 
@@ -170,6 +170,8 @@ print(paste("O Desvio Padrão pela tabela é:", round(desvio_padrao_tab, 2)))
 
 desvio_padrao_dados <- sd(dados)
 print(paste("O Desvio Padrão exato é:", round(desvio_padrao_dados, 2)))
+
+```
 
 ## 🧠 Considerações finais
 
