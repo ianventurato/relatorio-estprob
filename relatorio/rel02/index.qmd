@@ -41,10 +41,10 @@ Apresentar os conceitos básicos da linguagem R e seu funcionamento.
 ### Objetivos específicos
 
 0-Entender o que é a linguagem R
--Compreender como o ambiente R funciona
--Identificar os principais tipos de dados
--Conhecer as estruturas básicas da linguagem0
--Aplicar comandos simples para análise de dados
+- Compreender como o ambiente R funciona
+- Identificar os principais tipos de dados
+- Conhecer as estruturas básicas da linguagem0
+- Aplicar comandos simples para análise de dados
 
 ---
 
@@ -66,63 +66,81 @@ O R pode ser utilizado diretamente por meio do console, porém é comum o uso do
 
 O ambiente de trabalho é composto principalmente por:
 
--Console (execução de comandos)
--Editor de scripts (criação de códigos)
--Workspace (armazenamento de objetos)
+- Console (execução de comandos)
+- Editor de scripts (criação de códigos)
+- Workspace (armazenamento de objetos)
 
 ### Comandos básicos
 
 Os comandos são executados diretamente no console ou por meio de scripts. O operador <- é utilizado para atribuição de valores a objetos.
 
+```{r,eval = TRUE}
+
 2 + 2
 x <- 10
 y <- 5
 x + y
+```
 
 ### Objetos e tipos de dados
 
 No R, tudo é tratado como objeto. Os principais tipos de dados são:
 
--Numérico
--Caractere
--Lógico
+- Numérico
+- Caractere
+- Lógico
+
+```{r,eval = TRUE}
 
 a <- 10
 b <- "texto"
 c <- TRUE
+```
 
 ### Estruturas de dados
 
 As estruturas de dados são fundamentais para organizar informações. As principais são:
 
--Vetores: armazenam elementos do mesmo tipo
--Matrizes: dados organizados em linhas e colunas
--Listas: permitem diferentes tipos de dados
--Data frames: estruturas tabulares semelhantes a planilhas
+- Vetores: armazenam elementos do mesmo tipo
+- Matrizes: dados organizados em linhas e colunas
+- Listas: permitem diferentes tipos de dados
+- Data frames: estruturas tabulares semelhantes a planilhas
+
+```{r,eval = TRUE}
 
 v <- c(1, 2, 3, 4)
+```
 
 ### Funções
 
 Funções são blocos de código reutilizáveis que executam tarefas específicas. O R possui diversas funções prontas e também permite a criação de funções personalizadas.
 
+```{r,eval = TRUE}
+
 soma <- function(a, b) {
   return(a + b)
 }
+```
 
 ### Importação e exportação de dados
 
 O R permite trabalhar com dados externos, sendo possível importar e exportar arquivos.
 
+```{r,eval = TRUE}
+
 dados <- read.csv("arquivo.csv")
 write.csv(dados, "saida.csv")
+```
 
 ### Pacotes
 
 Os pacotes são conjuntos de funções adicionais que expandem as funcionalidades da linguagem.
 
+```{r,eval = TRUE}
+
 install.packages("ggplot2")
 library(ggplot2)
+```
 
 Eles são essenciais para análises mais avançadas e visualizações de dados.
 
@@ -130,10 +148,10 @@ Eles são essenciais para análises mais avançadas e visualizações de dados.
 
 Para garantir qualidade no código, é importante:
 
--Utilizar nomes claros para variáveis
--Comentar o código
--Manter organização nos scripts
--Evitar repetições desnecessárias
+- Utilizar nomes claros para variáveis
+- Comentar o código
+- Manter organização nos scripts
+- Evitar repetições desnecessárias
 
 ## 🧠 Conclusão
 
@@ -143,7 +161,7 @@ O entendimento dos conceitos básicos é fundamental para avançar no uso da lin
 
 ## 📖 Referências
 
--BATISTA, B. D. O.; OLIVEIRA, D. A. B. J. Coleção Estudando o Ambiente R (Volume I). Ouro Branco, MG: 2022.
+- BATISTA, B. D. O.; OLIVEIRA, D. A. B. J. Coleção Estudando o Ambiente R (Volume I). Ouro Branco, MG: 2022.
 
--Playlist de aulas sobre linguagem R (YouTube):
+- Playlist de aulas sobre linguagem R (YouTube):
 https://www.youtube.com/watch?v=pJmhR9MumAs&list=PL-20Z1XFWKR1DVL3ue5yhGBWcH-XUH67r
